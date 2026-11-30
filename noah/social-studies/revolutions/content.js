@@ -18,7 +18,15 @@
    Added Tue Nov 24 from the Canvas page "Revolution skeleton study notes slides 11/24" -> "Unit 4 Notes" slideshow, slides 1-6 ONLY
    (the page says "slides 1-6": Seven Years War, Post War Debt, Stamp Act, "Taxation without Representation", Sons of Liberty).
    Two cards that are NOT on the vocabulary paper (stampact, taxation; their hooks say so) and Day 2 questions on the notes.
-   Slides 7 onward (Boston Tea Party ... the Directory) have not been taught yet: add them only as their Canvas pages are posted.
+   Added Mon Nov 30 from the Canvas page "No More Kings-King George III- American Revolution- 11/30" -> "Unit 4 Notes" slideshow,
+   slides 7-16 ONLY (the page says "Slides 7-16 (American Revolution)": Boston Tea Party, Intolerable Acts, Continental Congress,
+   2nd Continental Congress, Declaration of Independence, Enlightenment, Revolutionary War, Yorktown, Treaty of Paris, the Constitution).
+   Four cards that are NOT on the vocabulary paper (teaparty on Day 2; yorktown, treatyparis, constitution on Day 3; hooks say so)
+   and Day 2 / Day 3 questions on the notes. The learn days were already over, so the cards sit on the learn days they belong with
+   and the app offers them as a "Catch up" step; days and `schedule` were left alone so Noah's ticks survive three days before the test.
+   The Boston Tea Party slide says "November 1773"; the card keeps the slide's date and the hook gives the usual one (Dec 16, 1773).
+   Not read: the "King George Reading" (a Drive file, not a Doc), the two videos, and the Stamp Act EdHelper form (graded classwork).
+   Slides 17 onward (the French Revolution ... Haiti) have not been taught yet: add them only as their Canvas pages are posted.
    This guide is a checker, not a textbook: it quizzes the vocabulary slides and walks through the answer when a question is missed. */
 window.GUIDE = {
   id: "noah-revolutions",
@@ -88,6 +96,11 @@ window.GUIDE = {
      def:"The colonists' argument that their natural rights were violated when Parliament, with no representatives from the colonies, taxed them.",
      short:"Taxed by a Parliament with no colonists in it",
      hook:"Also from your Unit 4 Notes slides, not the vocabulary paper. Representation = having someone in the room who speaks for you. The colonists had nobody in Parliament, so they said Parliament had no right to tax them. Natural rights is John Locke's idea (Unit 4 guide)."},
+    /* Day 2, from the Unit 4 Notes slides 7-16 (not on the vocabulary paper) */
+    {id:"teaparty",day:2,group:"A",kind:"idea",article:"the",term:"Boston Tea Party",
+     def:"In November 1773 (the date on your notes slide), colonists threw the cargo of tea into Boston Harbor in response to the Tea Act tax.",
+     short:"Colonists dumped tea into Boston Harbor, 1773",
+     hook:"This one is from your Unit 4 Notes slides, not the vocabulary paper. It was not a party: it was a protest. Tea Act tax → tea in the harbor. It is also why Parliament punished Boston next with the Intolerable Acts. (Most books give the night as December 16, 1773; the year 1773 is the part to know.)"},
 
     /* Day 3: America declares independence */
     {id:"declaration",day:3,group:"A",kind:"idea",article:"the",term:"Declaration of Independence",
@@ -102,6 +115,19 @@ window.GUIDE = {
      def:"The war between the American colonies and Great Britain that resulted in the formation of the United States.",
      short:"Colonies vs. Britain; created the United States",
      hook:"Result = the United States. If the question asks which revolution created a brand-new country, this is the one."},
+    /* Day 3, from the Unit 4 Notes slides 7-16 (not on the vocabulary paper) */
+    {id:"yorktown",day:3,group:"A",kind:"place",term:"Yorktown",
+     def:"The place in Virginia where British General Cornwallis surrendered to General George Washington after the French navy blocked his escape.",
+     short:"Where Cornwallis surrendered to Washington",
+     hook:"From your Unit 4 Notes slides, not the vocabulary paper. Picture a trap: Washington's army on land, the French navy on the water, and Cornwallis stuck in the middle. France joined in to hurt its enemy England, the same rivalry from the Seven Years' War."},
+    {id:"treatyparis",day:3,group:"A",kind:"idea",article:"the",term:"Treaty of Paris",
+     def:"The agreement that ended the Revolutionary War and recognized American independence.",
+     short:"Ended the war; recognized American independence",
+     hook:"From your Unit 4 Notes slides, not the vocabulary paper. A treaty is a written agreement between countries. The Declaration SAID the colonies were independent in 1776; the Treaty of Paris is England finally agreeing."},
+    {id:"constitution",day:3,group:"A",kind:"idea",article:"the",term:"Constitution",
+     def:"The plan that created a federal government for the United States with three branches: Legislative, Executive, and Judicial. The Bill of Rights goes with it.",
+     short:"Created a federal government with three branches",
+     hook:"From your Unit 4 Notes slides, not the vocabulary paper. Three branches so no one person holds all the power, the opposite of an absolute monarch. Legislative makes the laws, Executive carries them out, Judicial judges them."},
 
     /* Day 4: France's three estates */
     {id:"estatesgeneral",day:4,group:"E",kind:"idea",article:"the",term:"Estates-General",
@@ -242,6 +268,28 @@ window.GUIDE = {
     {t:["sonsliberty"],d:2,q:"The Sons of Liberty organized boycotts. What does it mean to boycott something?",
      a:["Refuse to buy it, as a protest","Buy as much of it as you can","Put a tax on it","Send it back to England for free"],
      e:"To boycott is to refuse to buy something to make a point. If nobody buys the taxed goods, England collects no tax on them."},
+    /* Day 2, Unit 4 Notes slides 7-9 (Canvas page "No More Kings-King George III- American Revolution- 11/30") */
+    {t:["teaparty"],d:2,q:"What did colonists do at the Boston Tea Party?",
+     a:["Threw the cargo of tea into Boston Harbor","Signed the Declaration of Independence","Met in Philadelphia to plan new boycotts","Paid the tea tax and went home"],
+     e:"The Boston Tea Party slide says colonists threw the cargo of tea into Boston Harbor. It was a protest, not a party."},
+    {t:["teaparty"],d:2,q:"The Boston Tea Party was a response to which tax?",
+     a:["The Tea Act tax","The Stamp Act tax on printed paper","A French tax on bread","A tax on British soldiers"],
+     e:"Tea in the harbor, Tea Act tax. The Stamp Act came earlier, in 1765, and was about printed paper."},
+    {t:["teaparty"],d:2,q:"In what year was the Boston Tea Party?",
+     a:["1773","1765","1776","1789"],
+     e:"1773. It sits between the Stamp Act (1765) and the Declaration of Independence (1776). 1789 is the French Revolution."},
+    {t:["intolerable","teaparty"],d:2,q:"According to your Unit 4 Notes, why did the English Parliament pass the laws the colonists called the Intolerable Acts?",
+     a:["To punish Boston","To thank the colonists for helping win the war","To end the Stamp Act","To give the colonies representatives in Parliament"],
+     e:"The Intolerable Acts slide starts with “To punish Boston.” Boston had just dumped the tea, so the punishment came next. Your vocabulary slide describes the acts more generally, as ways to make money off the colonists."},
+    {t:["intolerable"],d:2,q:"According to your Unit 4 Notes, what did the Intolerable Acts do?",
+     a:["Closed Boston's harbor and made Massachusetts house British troops at its own expense","Put a tax on all printed paper items","Let the colonists choose their own king","Sent the Sons of Liberty to Parliament"],
+     e:"Two things from the slide: the harbor was closed, and Massachusetts had to house British troops and pay for it. The tax on printed paper is the Stamp Act."},
+    {t:["congress","intolerable"],d:2,q:"Why did the other colonies send delegates to Philadelphia in 1774?",
+     a:["They rallied behind Massachusetts","England ordered them to","They wanted to help punish Boston","They were choosing a new king"],
+     e:"The Continental Congress slide says other colonies rallied behind Massachusetts. When Boston was punished, the colonies stood together."},
+    {t:["congress"],d:2,q:"What did the first Continental Congress do in 1774?",
+     a:["Organized new boycotts and agreed to defend themselves, but did not cut ties to England yet","Declared independence from England right away","Surrendered to the British army","Wrote the Constitution"],
+     e:"The slide ends with “They did not cut their ties to England…..yet.” Independence comes two years later, at the 2nd Continental Congress."},
 
     /* Day 3 */
     {t:["declaration"],d:3,q:"What did the Declaration of Independence declare?",
@@ -262,6 +310,43 @@ window.GUIDE = {
     {t:["amrev"],d:3,q:"What was the result of the American Revolution?",
      a:["The formation of the United States","The Reign of Terror","The rivalry between Britain and France","The beheading of the king"],
      e:"The slide says the war resulted in the formation of the United States. The beheaded king and the Reign of Terror belong to the French Revolution."},
+    /* Day 3, Unit 4 Notes slides 10-16 (Canvas page "No More Kings-King George III- American Revolution- 11/30") */
+    {t:["congress","declaration"],d:3,q:"What did the 2nd Continental Congress vote for in July of 1776?",
+     a:["Independence from England","A new tax on tea","Peace with King George III","Joining France as a colony"],
+     e:"The first Congress (1774) did not cut ties. The 2nd Continental Congress, in July 1776, voted for independence."},
+    {t:["declaration","jefferson"],d:3,q:"On what date did the 2nd Continental Congress approve Thomas Jefferson's Declaration of Independence?",
+     a:["July 4, 1776","July 14, 1789","June 20, 1789","July 4, 1765"],
+     e:"July 4th, 1776, which is why the Fourth of July is a holiday. July 14, 1789 and June 20, 1789 are both dates from France."},
+    {t:["declaration"],d:3,q:"Jefferson wrote that people have “certain unalienable Rights.” Which three did he name?",
+     a:["Life, Liberty, and the pursuit of Happiness","Gold, glory, and God","Taxation, representation, and trade","Peace, land, and bread"],
+     e:"Look at the Declaration of Independence slide in your Unit 4 Notes: “Life, Liberty, and the pursuit of Happiness.” Unalienable means they can't be taken away."},
+    {t:["declaration"],d:3,q:"According to the Declaration of Independence, when are people justified in getting rid of a government?",
+     a:["When the government abuses their rights","Whenever taxes go up","When a new king is crowned","Never; people must always obey"],
+     e:"The slide says all people are justified in getting rid of any government that abuses those rights. That is the argument for the whole revolution."},
+    {t:["declaration","jefferson"],d:3,q:"Jefferson based the Declaration on the idea that people have the right to get rid of an oppressive government. Which Enlightenment thinker does your notes slide name?",
+     a:["John Locke","Thomas Hobbes","Louis XIV","King George III"],
+     e:"The Enlightenment slide puts (John Locke) right after that idea. Hobbes argued the opposite in the Unit 4 guide: people need a strong ruler."},
+    {t:["amrev"],d:3,q:"During the Revolutionary War, which general kept the American army intact and motivated?",
+     a:["George Washington","General Cornwallis","Thomas Jefferson","King George III"],
+     e:"The Revolutionary War slide names General George Washington. Cornwallis was the British general, and Jefferson was the writer, not the general."},
+    {t:["yorktown","louis16"],d:3,q:"Which country joined the war on America's side?",
+     a:["France","Prussia","Austria","Portugal"],
+     e:"The Yorktown slide says France joined on America's side. That matches your vocabulary card for Louis XVI: the King of France who helped the colonists win."},
+    {t:["yorktown","sevenyears"],d:3,q:"According to your Unit 4 Notes, why did France join the war on America's side?",
+     a:["To hurt its enemy England","Because France wanted to rule the colonies again","Because King George III asked for help","To stop the Boston Tea Party"],
+     e:"The slide says France joined “in an effort to hurt its enemy England.” Britain and France had been rivals since the Seven Years' War."},
+    {t:["yorktown"],d:3,q:"What happened at Yorktown, Virginia?",
+     a:["British General Cornwallis surrendered to General Washington","The Continental Congress voted for independence","Colonists threw tea into the harbor","The Constitution was written"],
+     e:"The French navy blocked Cornwallis's escape, so he surrendered to Washington. Look back at the Yorktown slide."},
+    {t:["treatyparis"],d:3,q:"What did the Treaty of Paris do?",
+     a:["Ended the war and recognized American independence","Started the Seven Years' War","Put a tax on tea","Made George Washington a king"],
+     e:"Two jobs on the slide: it ended the war, and it recognized American independence. England had decided the war was too expensive and far from won."},
+    {t:["constitution"],d:3,q:"The Constitution created a federal government with how many branches?",
+     a:["Three","Two","Four","Thirteen"],
+     e:"Three: Legislative, Executive, and Judicial. Thirteen is the number of colonies."},
+    {t:["constitution"],d:3,q:"Which list names the three branches of government in the Constitution?",
+     a:["Legislative, Executive, Judicial","First Estate, Second Estate, Third Estate","Priests, nobles, citizens","Congress, Parliament, National Assembly"],
+     e:"Legislative, Executive, Judicial. The three estates are France's levels of society, a different set of three."},
 
     /* Day 4 */
     {t:["estatesgeneral"],d:4,q:"How many estates was French society divided into?",
@@ -380,13 +465,22 @@ window.GUIDE = {
      e:"Each step causes the next: the war costs money, the debt leads to a tax, the tax leads to the complaint, and the complaint leads to boycotts. It is the same order as slides 2 to 6."},
     {t:["stampact","taxation"],d:"C",q:"The colonists were angry about the Stamp Act. Which statement best explains why?",
      a:["Parliament taxed them directly, and no one from the colonies sat in Parliament","They did not want England to win the Seven Years' War","They wanted King Louis XVI to be their king","They thought printed paper should be against the law"],
-     e:"Two ideas from the notes fit together: it was a direct tax (Stamp Act slide), and the colonies had no representatives in Parliament (“Taxation without Representation” slide)."}
+     e:"Two ideas from the notes fit together: it was a direct tax (Stamp Act slide), and the colonies had no representatives in Parliament (“Taxation without Representation” slide)."},
+    {t:["teaparty","intolerable","congress","declaration","yorktown","treatyparis"],d:"C",q:"Which chain puts the American Revolution part of your Unit 4 Notes in the right order?",
+     a:["Boston Tea Party → Intolerable Acts → Continental Congress → Declaration of Independence → Yorktown → Treaty of Paris","Declaration of Independence → Boston Tea Party → Treaty of Paris → Intolerable Acts → Continental Congress → Yorktown","Treaty of Paris → Yorktown → Declaration of Independence → Continental Congress → Intolerable Acts → Boston Tea Party","Intolerable Acts → Boston Tea Party → Yorktown → Continental Congress → Treaty of Paris → Declaration of Independence"],
+     e:"Each step answers the one before: tea in the harbor, Boston is punished, the colonies meet, they declare independence, they win at Yorktown, and the treaty makes it official. It is the same order as slides 7 to 15."},
+    {t:["constitution","democracy"],d:"C",q:"How is the government the Constitution created different from an absolute monarchy?",
+     a:["Power is split among three branches instead of resting with one ruler","The king makes every law by himself","The priests hold all the power","There are no laws at all"],
+     e:"An absolute monarch holds all the power alone. The Constitution splits power three ways: Legislative, Executive, and Judicial."}
   ],
 
   orders: [
     {q:"Put the American story in order, earliest first.",
      items:["The Seven Years' War (French and Indian War)","Britain makes money off the colonists, mostly with taxes","The Continental Congress meets in Philadelphia","The Declaration of Independence is written (1776)","The United States is formed"],
      e:"A costly war, then taxes the colonists couldn't tolerate, then delegates meet, declare independence, and win a new country."},
+    {q:"Put the road to American independence in order, earliest first.",
+     items:["The Stamp Act (1765)","The Boston Tea Party (1773)","The Continental Congress meets in Philadelphia (1774)","The Declaration of Independence is approved (July 4, 1776)","Cornwallis surrenders at Yorktown","The Treaty of Paris recognizes American independence"],
+     e:"Follow the dates in your Unit 4 Notes: 1765, 1773, 1774, 1776, then the win at Yorktown and the treaty that ends the war."},
     {q:"Put the French Revolution in order, earliest first.",
      items:["The Tennis Court Oath (June 20, 1789)","The attack on the Bastille (July 14, 1789)","The Reign of Terror (1793–1794)","The French Revolution ends (1799)"],
      e:"The oath comes a few weeks before the Bastille, both in 1789. The Reign of Terror is in the middle, and the revolution runs until 1799."}
