@@ -26,7 +26,13 @@
    and the app offers them as a "Catch up" step; days and `schedule` were left alone so Noah's ticks survive three days before the test.
    The Boston Tea Party slide says "November 1773"; the card keeps the slide's date and the hook gives the usual one (Dec 16, 1773).
    Not read: the "King George Reading" (a Drive file, not a Doc), the two videos, and the Stamp Act EdHelper form (graded classwork).
-   Slides 17 onward (the French Revolution ... Haiti) have not been taught yet: add them only as their Canvas pages are posted.
+   Added Wed Dec 2 from the Canvas page "Marie Antoinette- 12/2" -> "Unit 4 Notes" slideshow, slides 17-27 ONLY (the page says
+   "Slides 17-27": The French Revolution, the five causes, Louis XVI calls the Estates-General, the Estate System, voting, five weeks
+   of debate). Questions only, on cards Noah already has (Day 4 and Day 5) plus two connection questions: no new cards the day before
+   the vocabulary test. The notes say the 3rd Estate is 98%; the vocabulary slide says "over 97%"; no question makes him choose.
+   Not read: the Marie Antoinette article (a Drive PDF, given on paper in class) and the video. The page also says "Begin French
+   Revolution slideshow" (a second deck); it was read but not quizzed, since the page does not say how far the class got.
+   Slides 28 onward (National Assembly ... the Directory) have not been taught yet: add them only as their Canvas pages are posted.
    This guide is a checker, not a textbook: it quizzes the vocabulary slides and walks through the answer when a question is missed. */
 window.GUIDE = {
   id: "noah-revolutions",
@@ -370,6 +376,19 @@ window.GUIDE = {
     {t:["firstestate","secondestate","thirdestate"],d:4,q:"Which list puts the estates in order from highest to lowest?",
      a:["Priests and religious leaders, noble families, everyday citizens","Noble families, priests and religious leaders, everyday citizens","Everyday citizens, noble families, priests and religious leaders","Priests and religious leaders, everyday citizens, noble families"],
      e:"First Estate = church, Second = nobles, Third = everyday citizens. Count down 1, 2, 3 from the top."},
+    /* Day 4, Unit 4 Notes slides 25-27 (Canvas page "Marie Antoinette- 12/2") */
+    {t:["estatesgeneral"],d:4,q:"According to your Unit 4 Notes, how many votes did each estate get in the Estates-General?",
+     a:["One vote each","One vote for every person in the estate","Three votes each","Only the Third Estate could vote"],
+     e:"The Estate System slide says each of the three estates got ONE vote. It did not matter how many people were in the estate."},
+    {t:["estatesgeneral","thirdestate"],d:4,q:"Why was one vote per estate unfair to the Third Estate?",
+     a:["It was almost all of the people, but the other two estates could outvote it 2 to 1","It was not allowed to come to the meeting","It had to vote the same way as the king","It got more votes than the other two estates put together"],
+     e:"Almost everyone in France was in the Third Estate, yet it had just one vote out of three. If the First and Second Estates agreed, they won every time."},
+    {t:["firstestate","secondestate","thirdestate"],d:4,q:"The voting slide in your notes asks, “Raise taxes on peasants?” How did the three estates answer?",
+     a:["First Estate yes, Second Estate yes, Third Estate no","All three estates said no","First Estate no, Second Estate no, Third Estate yes","All three estates said yes"],
+     e:"Yes, yes, NO. Two estates outvote one, so the tax goes up even though the Third Estate, the people who would pay it, said no. Look at the Voting in the Estate System slide."},
+    {t:["estatesgeneral"],d:4,q:"What happened during the first five weeks of the Estates-General meeting in 1789?",
+     a:["Little was accomplished; they argued over how to meet and vote","They wrote a new constitution for France","They voted to end the monarchy","They lowered taxes on the peasants"],
+     e:"The notes say little was accomplished for five weeks as the assembly debated proper meeting and voting procedures. That frustration is what comes right before the Tennis Court Oath."},
 
     /* Day 5 */
     {t:["louis16"],d:5,q:"What happened to Louis XVI during the French Revolution?",
@@ -402,6 +421,37 @@ window.GUIDE = {
     {t:["assembly"],d:5,q:"What was the National Assembly?",
      a:["The law-making body in France","The assembly of American delegates in Philadelphia","The committee that carried out the Reign of Terror","The highest estate in French society"],
      e:"The slide says it was the law-making body in France that passed the Declaration of the Rights of Man."},
+    /* Day 5, Unit 4 Notes slides 17-24 (Canvas page "Marie Antoinette- 12/2") */
+    {t:["frenchrev"],d:5,q:"According to your Unit 4 Notes, the French Revolution transformed France from an absolute monarchy into what?",
+     a:["A republic of free and equal citizens","A colony of Great Britain","A country ruled by the First Estate","A bigger absolute monarchy"],
+     e:"The French Revolution slide says France was transformed from an absolute monarchy to a republic of free and equal citizens. One ruler with all the power became citizens with equal rights."},
+    {t:["frenchrev"],d:5,q:"The first cause of the French Revolution in your notes is the spread of which ideas?",
+     a:["Enlightenment ideas","Ideas about exploring new trade routes","Ideas from the Sons of Liberty about tea","Ideas about the divine right of kings"],
+     e:"The Causes of the French Revolution slide starts with the spread of Enlightenment ideas: government's power is based on the consent of the governed."},
+    {t:["frenchrev"],d:5,q:"Your notes say that if a government is corrupt, people have “the right of revolution.” Which thinker is named on that slide?",
+     a:["John Locke","Thomas Hobbes","Louis XIV","Maximilien Robespierre"],
+     e:"(John Locke) is on the slide. It is the same Locke idea Jefferson used in the Declaration of Independence: people can get rid of a government that abuses their rights."},
+    {t:["frenchrev","sevenyears","louis16"],d:5,q:"The second cause in your notes is war debt. Why was France deeply in debt?",
+     a:["It lost the Seven Years' War and then spent money helping defeat England in the American Revolution","It paid for the Boston Tea Party","It bought the thirteen colonies from Britain","It gave all of its money to the Third Estate"],
+     e:"Two wars on the slide: France lost the Seven Years' War, and then it helped the Americans beat England. Both cost a lot of money."},
+    {t:["frenchrev"],d:5,q:"By 1787, where was nearly half of France's yearly revenue going?",
+     a:["To pay just the interest on its loans","To feed the Third Estate","To build ships for the American colonists","To pay the priests of the First Estate"],
+     e:"The notes say France was spending nearly half its annual revenues paying just the interest from its loans. Half the money was gone before anything else got paid for."},
+    {t:["frenchrev","thirdestate"],d:5,q:"The third cause in your notes is food shortages. What happened in 1788–1789?",
+     a:["Bad winters ruined harvests and the price of bread rose dramatically","England blocked every French port","The king made it illegal to bake bread","The nobles bought all the farms"],
+     e:"Bad winters → ruined harvests → expensive bread → hungry people. The slide says the starvation led to violence and rioting in early 1789."},
+    {t:["thirdestate","firstestate","secondestate"],d:5,q:"The fourth cause is the tax burden on peasants. Who paid little in taxes while the poor paid a lot?",
+     a:["The nobility and the clergy","The peasants in the countryside","The American colonists","The poor people in the cities"],
+     e:"The slide says the peasants resented the nobility and clergy, many of them very wealthy, who paid little in taxes. Clergy = First Estate, nobility = Second Estate."},
+    {t:["marie"],d:5,q:"The fifth cause is the lifestyles of the upper class. Whose waste at the royal court at Versailles do your notes say especially disgusted the peasants?",
+     a:["The Queen, Marie Antoinette","King George III","Maximilien Robespierre","Thomas Jefferson"],
+     e:"The slide names the royal court at Versailles, “especially the Queen, Marie Antoinette.” It matches your vocabulary card: she spent lavishly."},
+    {t:["louis16","estatesgeneral"],d:5,q:"In May 1789, with France on the verge of financial collapse, what did King Louis XVI do?",
+     a:["Called the first meeting of the Estates-General in 175 years","Wrote the Declaration of the Rights of Man","Declared war on the American colonies","Took the Tennis Court Oath"],
+     e:"The notes say Louis XVI called the first meeting of the Estates-General in 175 years to resolve the crisis. He needed all three estates to help fix the money problem."},
+    {t:["louis16","estatesgeneral"],d:5,q:"How long had it been since the Estates-General last met when Louis XVI called it in 1789?",
+     a:["175 years","13 years","7 years","2 years"],
+     e:"175 years. Kings of France had ruled without it for that long, which shows how desperate Louis XVI was for a way out of the money crisis."},
 
     /* Day 6 */
     {t:["bastille"],d:6,q:"What was the Bastille?",
@@ -471,7 +521,13 @@ window.GUIDE = {
      e:"Each step answers the one before: tea in the harbor, Boston is punished, the colonies meet, they declare independence, they win at Yorktown, and the treaty makes it official. It is the same order as slides 7 to 15."},
     {t:["constitution","democracy"],d:"C",q:"How is the government the Constitution created different from an absolute monarchy?",
      a:["Power is split among three branches instead of resting with one ruler","The king makes every law by himself","The priests hold all the power","There are no laws at all"],
-     e:"An absolute monarch holds all the power alone. The Constitution splits power three ways: Legislative, Executive, and Judicial."}
+     e:"An absolute monarch holds all the power alone. The Constitution splits power three ways: Legislative, Executive, and Judicial."},
+    {t:["frenchrev","marie"],d:"C",q:"Which one is NOT one of the five causes of the French Revolution in your Unit 4 Notes?",
+     a:["A British tax on printed paper","War debt","Food shortages","The lifestyles of the upper class"],
+     e:"The tax on printed paper is the Stamp Act, from the American story. The five French causes are Enlightenment ideas, war debt, food shortages, the tax burden on peasants, and the lifestyles of the upper class."},
+    {t:["sevenyears","frenchrev","stampact"],d:"C",q:"War debt shows up in both revolutions. Which statement is correct?",
+     a:["England's war debt led to taxes on the colonists; France's war debt helped cause the French Revolution","Neither England nor France had any debt","England's debt caused the French Revolution, and France's debt caused the Boston Tea Party","Only France had debt, and it was paid off by the American colonists"],
+     e:"Same problem, two countries. England taxed its colonists to pay for the Seven Years' War, and they rebelled. France was in debt from that war and from helping America, and its own people rebelled."}
   ],
 
   orders: [
